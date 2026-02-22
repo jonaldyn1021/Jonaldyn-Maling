@@ -1,0 +1,154 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0f1f;
+    color: white;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+
+#navbar {
+    background-color: #050816;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+#navbar a:hover {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+
+#hero {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.glow {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff,
+                 0 0 20px #00f7ff,
+                 0 0 40px #00f7ff;
+}
+
+
+#about {
+    background-color: #111827;
+}
+
+
+#skills {
+    background-color: #1f2937;
+}
+
+.skill-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background-color: #111827;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+.skill:hover {
+    background-color: #00f7ff;
+    color: black;
+    transform: scale(1.1);
+}
+
+
+#projects {
+    background-color: #111827;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #1f2937;
+    width: 250px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.project-card h3 {
+    color: #00f7ff;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px #00f7ff;
+}
+
+
+#contact {
+    background-color: #1f2937;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #00f7ff;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: white;
+    box-shadow: 0 0 15px #00f7ff;
+}
+
+
+@media (max-width: 768px) {
+    .skill-box,
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    input, textarea {
+        width: 95%;
+    }
+}
